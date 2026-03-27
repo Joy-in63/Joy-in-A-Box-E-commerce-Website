@@ -1,0 +1,73 @@
+body { background-color: pink;
+font-family: Arial;
+mrgin: 0;
+}
+header {
+text-align; ceter;
+padding: 10px;
+}
+.logo a }
+text-declartion: none
+color: black;
+}
+nav ul }
+display: flex;
+justify-content: center;
+list-style: none;
+padding: 0;
+}
+nav li {
+margin: 10px;
+}
+.hero }
+text-align: center;
+padding: 50px
+background: pink;
+}
+.grid {
+display: flex;
+justify-contect: center;
+gap: 20px;
+}
+.card img {
+width: 100%;
+}
+#topBth {
+position: fixed;
+bottom: 60px;
+right: 20px;
+}
+.whatapp {
+position: fixed;
+bottom: 60px
+right: 20px
+font-size: 24px;
+}
+footer {
+text-align: center;
+padding: 20px;
+background: #eee;
+}
+@medi (max-width: 60px) {
+nav ul {
+flex-direction: colomn;
+}
+.card {
+border: 1px solid #ddd;
+padding: 10px;
+boader-radius: 10px;
+text-align: center;
+transition:0.3s;
+}
+.card:hover {
+transform: scale(1.05);
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+button {
+background:black;
+color:white;
+padding 8px;
+border: none;
+cursor: pointer;
+}
+}
